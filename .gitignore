@@ -1,0 +1,9 @@
+# Jupyter & Python cache
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+
+# OS & IDE files
+.DS_Store
+.positron/
